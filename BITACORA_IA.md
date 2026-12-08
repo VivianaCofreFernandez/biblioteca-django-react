@@ -6,8 +6,8 @@
 | **Proyecto** | Sistema de catálogo bibliotecario: API REST en Django, PostgreSQL, Docker y SPA en React |
 | **Integrante** | Viviana Cofré Fernández |
 | **Repositorio** | https://github.com/VivianaCofreFernandez/biblioteca-django-react |
-| **API en producción** | [PEGAR URL DE LA API EN RENDER] |
-| **Frontend en producción** | [PEGAR URL DEL FRONTEND EN RENDER] |
+| **API en producción** | https://biblioteca-api-sk2g.onrender.com |
+| **Frontend en producción** | https://biblioteca-front-wgad.onrender.com |
 
 ## Herramientas utilizadas
 
