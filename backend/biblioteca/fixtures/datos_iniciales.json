@@ -1,0 +1,302 @@
+[
+  {
+    "model": "biblioteca.categoria",
+    "pk": 1,
+    "fields": {
+      "nombre": "Novela",
+      "descripcion": "Narrativa extensa de ficción"
+    }
+  },
+  {
+    "model": "biblioteca.categoria",
+    "pk": 2,
+    "fields": {
+      "nombre": "Poesía",
+      "descripcion": "Obras en verso"
+    }
+  },
+  {
+    "model": "biblioteca.categoria",
+    "pk": 3,
+    "fields": {
+      "nombre": "Cuento",
+      "descripcion": "Narrativa breve"
+    }
+  },
+  {
+    "model": "biblioteca.categoria",
+    "pk": 4,
+    "fields": {
+      "nombre": "Ensayo",
+      "descripcion": "Textos de reflexión y análisis"
+    }
+  },
+  {
+    "model": "biblioteca.categoria",
+    "pk": 5,
+    "fields": {
+      "nombre": "Infantil",
+      "descripcion": "Literatura para niñas y niños"
+    }
+  },
+  {
+    "model": "biblioteca.autor",
+    "pk": 1,
+    "fields": {
+      "nombre": "Gabriel García Márquez",
+      "nacionalidad": "Colombia"
+    }
+  },
+  {
+    "model": "biblioteca.autor",
+    "pk": 2,
+    "fields": {
+      "nombre": "Isabel Allende",
+      "nacionalidad": "Chile"
+    }
+  },
+  {
+    "model": "biblioteca.autor",
+    "pk": 3,
+    "fields": {
+      "nombre": "Pablo Neruda",
+      "nacionalidad": "Chile"
+    }
+  },
+  {
+    "model": "biblioteca.autor",
+    "pk": 4,
+    "fields": {
+      "nombre": "Jorge Luis Borges",
+      "nacionalidad": "Argentina"
+    }
+  },
+  {
+    "model": "biblioteca.autor",
+    "pk": 5,
+    "fields": {
+      "nombre": "Julio Cortázar",
+      "nacionalidad": "Argentina"
+    }
+  },
+  {
+    "model": "biblioteca.autor",
+    "pk": 6,
+    "fields": {
+      "nombre": "Roberto Bolaño",
+      "nacionalidad": "Chile"
+    }
+  },
+  {
+    "model": "biblioteca.autor",
+    "pk": 7,
+    "fields": {
+      "nombre": "Gabriela Mistral",
+      "nacionalidad": "Chile"
+    }
+  },
+  {
+    "model": "biblioteca.autor",
+    "pk": 8,
+    "fields": {
+      "nombre": "Mario Vargas Llosa",
+      "nacionalidad": "Perú"
+    }
+  },
+  {
+    "model": "biblioteca.libro",
+    "pk": 1,
+    "fields": {
+      "titulo": "Cien años de soledad",
+      "isbn": "978-0-0000-0001-1",
+      "anio_publicacion": 1967,
+      "stock": 5,
+      "categoria": 1,
+      "autores": [
+        1
+      ],
+      "creado_en": "2026-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "biblioteca.libro",
+    "pk": 2,
+    "fields": {
+      "titulo": "La casa de los espíritus",
+      "isbn": "978-0-0000-0002-8",
+      "anio_publicacion": 1982,
+      "stock": 4,
+      "categoria": 1,
+      "autores": [
+        2
+      ],
+      "creado_en": "2026-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "biblioteca.libro",
+    "pk": 3,
+    "fields": {
+      "titulo": "Veinte poemas de amor y una canción desesperada",
+      "isbn": "978-0-0000-0003-5",
+      "anio_publicacion": 1924,
+      "stock": 3,
+      "categoria": 2,
+      "autores": [
+        3
+      ],
+      "creado_en": "2026-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "biblioteca.libro",
+    "pk": 4,
+    "fields": {
+      "titulo": "Ficciones",
+      "isbn": "978-0-0000-0004-2",
+      "anio_publicacion": 1944,
+      "stock": 2,
+      "categoria": 3,
+      "autores": [
+        4
+      ],
+      "creado_en": "2026-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "biblioteca.libro",
+    "pk": 5,
+    "fields": {
+      "titulo": "Rayuela",
+      "isbn": "978-0-0000-0005-9",
+      "anio_publicacion": 1963,
+      "stock": 3,
+      "categoria": 1,
+      "autores": [
+        5
+      ],
+      "creado_en": "2026-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "biblioteca.libro",
+    "pk": 6,
+    "fields": {
+      "titulo": "Los detectives salvajes",
+      "isbn": "978-0-0000-0006-6",
+      "anio_publicacion": 1998,
+      "stock": 2,
+      "categoria": 1,
+      "autores": [
+        6
+      ],
+      "creado_en": "2026-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "biblioteca.libro",
+    "pk": 7,
+    "fields": {
+      "titulo": "Desolación",
+      "isbn": "978-0-0000-0007-3",
+      "anio_publicacion": 1922,
+      "stock": 4,
+      "categoria": 2,
+      "autores": [
+        7
+      ],
+      "creado_en": "2026-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "biblioteca.libro",
+    "pk": 8,
+    "fields": {
+      "titulo": "La ciudad y los perros",
+      "isbn": "978-0-0000-0008-0",
+      "anio_publicacion": 1963,
+      "stock": 3,
+      "categoria": 1,
+      "autores": [
+        8
+      ],
+      "creado_en": "2026-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "biblioteca.libro",
+    "pk": 9,
+    "fields": {
+      "titulo": "El Aleph",
+      "isbn": "978-0-0000-0009-7",
+      "anio_publicacion": 1949,
+      "stock": 2,
+      "categoria": 3,
+      "autores": [
+        4
+      ],
+      "creado_en": "2026-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "biblioteca.libro",
+    "pk": 10,
+    "fields": {
+      "titulo": "Crónica de una muerte anunciada",
+      "isbn": "978-0-0000-0010-3",
+      "anio_publicacion": 1981,
+      "stock": 6,
+      "categoria": 1,
+      "autores": [
+        1
+      ],
+      "creado_en": "2026-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "biblioteca.libro",
+    "pk": 11,
+    "fields": {
+      "titulo": "Eva Luna",
+      "isbn": "978-0-0000-0011-0",
+      "anio_publicacion": 1987,
+      "stock": 3,
+      "categoria": 1,
+      "autores": [
+        2
+      ],
+      "creado_en": "2026-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "biblioteca.libro",
+    "pk": 12,
+    "fields": {
+      "titulo": "Bestiario",
+      "isbn": "978-0-0000-0012-7",
+      "anio_publicacion": 1951,
+      "stock": 2,
+      "categoria": 3,
+      "autores": [
+        5
+      ],
+      "creado_en": "2026-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "biblioteca.libro",
+    "pk": 13,
+    "fields": {
+      "titulo": "Antología de poesía chilena (ejemplo)",
+      "isbn": "978-0-0000-0013-4",
+      "anio_publicacion": 2005,
+      "stock": 1,
+      "categoria": 2,
+      "autores": [
+        3,
+        7
+      ],
+      "creado_en": "2026-01-01T12:00:00Z"
+    }
+  }
+]
